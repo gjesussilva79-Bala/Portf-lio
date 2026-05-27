@@ -1,2 +1,0 @@
-# Portf-lio
-Primeiro portfólio 
